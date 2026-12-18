@@ -21,7 +21,8 @@ Luego abre `http://localhost:8000`.
 Coloca los archivos locales en `assets/images/` usando estos nombres recomendados:
 
 - `portada.jpg`
-- `inicio.jpg`
+- `inicio.jpeg`
+- `regalo.jpeg`
 - `recuerdo-01.jpg`
 - `recuerdo-02.jpeg`
 - `recuerdo-03.jpeg` a `recuerdo-09.jpeg` (siete espacios adicionales en la galería)

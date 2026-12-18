@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <defs>
+    <g id="snoopy" stroke="#55453f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M72 211c7-34 41-54 91-52 39 2 66 24 72 54l-8 29H87z" fill="#fffdf9"/>
+      <path d="M115 229v28m76-27v27" fill="none"/>
+      <path d="M181 163c-7-17-1-37 14-49 15-12 42-12 58 1 13 11 16 29 8 44l-22 17-42-2z" fill="#fffdf9"/>
+      <path d="M230 119c12-18 29-16 36 1 7 18-1 35-18 46l-20-7z" fill="#2e2928" stroke="none"/>
+      <ellipse cx="263" cy="151" rx="24" ry="15" fill="#fffdf9"/>
+      <ellipse cx="287" cy="145" rx="7" ry="5" fill="#2e2928" stroke="none"/>
+      <circle cx="222" cy="135" r="3.5" fill="#2e2928" stroke="none"/>
+      <path d="M246 182c-6 13-17 19-29 16-9-2-14-9-14-18" fill="none"/>
+      <path d="M89 184c-18 2-27 15-24 28 3 10 13 13 25 8m141-4c12 3 18 12 17 23" fill="none"/>
+      <path d="M155 165c3 9 11 14 22 15" fill="none" stroke="#d88491" stroke-width="7"/>
+    </g>
+    <g id="fifi" stroke="#55453f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M305 211c4-31 28-48 58-46 30 2 52 20 54 48l-10 29h-91z" fill="#fffdf9"/>
+      <path d="M329 229v28m58-26v26" fill="none"/>
+      <path d="M317 164c-12-10-12-28-3-41 10-14 29-19 46-13 17 6 26 22 22 38l-18 20z" fill="#fffdf9"/>
+      <circle cx="320" cy="125" r="13" fill="#fffdf9"/><circle cx="344" cy="113" r="12" fill="#fffdf9"/>
+      <path d="M321 117c-10-19 4-29 14-19 8-17 26-10 22 5 19-4 22 13 8 20" fill="#f6c9d5" stroke="#ca8497" stroke-width="3"/>
+      <path d="M365 128c13-10 27-4 31 8 4 13-3 26-16 32l-19-9z" fill="#fffdf9"/>
+      <ellipse cx="393" cy="150" rx="19" ry="13" fill="#fffdf9"/>
+      <ellipse cx="411" cy="145" rx="6" ry="4.5" fill="#2e2928" stroke="none"/>
+      <circle cx="352" cy="133" r="3.5" fill="#2e2928" stroke="none"/>
+      <path d="M369 176c7 11 17 14 27 10" fill="none"/>
+      <path d="M405 194c16-10 23-4 20 5-3 9-13 8-15 2" fill="none"/>
+    </g>
+    <g id="heart" fill="#e99aa9">
+      <path d="M0 8C-12-2-25 13 0 31 25 13 12-2 0 8z"/>
+    </g>
+    <g id="flower" stroke="#718f73" stroke-width="3" stroke-linecap="round">
+      <path d="M0 20v31m0-13-11-8m11 14 11-8" fill="none"/>
+      <circle cy="10" r="6" fill="#f2b8c6" stroke="none"/><circle cx="-7" cy="5" r="6" fill="#fce4ec" stroke="none"/><circle cx="7" cy="5" r="6" fill="#fce4ec" stroke="none"/><circle cy="0" r="6" fill="#f6c9d5" stroke="none"/><circle cy="7" r="3" fill="#e7bd70" stroke="none"/>
+    </g>
+  </defs>
+
+  <symbol id="walk" viewBox="0 0 480 300">
+    <ellipse cx="240" cy="264" rx="170" ry="12" fill="#8bbccf" opacity=".2"/>
+    <g transform="translate(-42 0)"><use href="#snoopy"/><path d="m94 260-11 13m34-14-3 14" stroke="#55453f" stroke-width="4" stroke-linecap="round"/><path d="M253 206q20 2 31-8" fill="none" stroke="#55453f" stroke-width="4" stroke-linecap="round"/></g>
+    <g transform="translate(-21 0)"><use href="#fifi"/><path d="m336 260-9 13m36-13 3 13" stroke="#55453f" stroke-width="4" stroke-linecap="round"/></g>
+    <use href="#heart" transform="translate(253 66) scale(.5)"/><path d="M72 251q19-14 34 0m296-2q16-13 30 0" fill="none" stroke="#d9a2a9" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 9"/>
+  </symbol>
+
+  <symbol id="hug" viewBox="0 0 480 300">
+    <ellipse cx="240" cy="266" rx="150" ry="11" fill="#d7c8ef" opacity=".45"/>
+    <g transform="translate(0 4)"><use href="#snoopy"/><use href="#fifi" transform="translate(-107 0)"/></g>
+    <path d="M257 195q32 34 67 4m-97-2q-27 29-47 14" fill="none" stroke="#55453f" stroke-width="7" stroke-linecap="round"/>
+    <use href="#heart" transform="translate(231 54) scale(.7)"/><use href="#heart" transform="translate(281 77) scale(.38)"/>
+    <path d="M211 124q20-20 40 0" fill="none" stroke="#e99aa9" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="flowers" viewBox="0 0 480 300">
+    <ellipse cx="240" cy="267" rx="165" ry="11" fill="#b7d9e8" opacity=".45"/>
+    <use href="#snoopy" transform="translate(-20 0)"/><use href="#fifi" transform="translate(8 0)"/>
+    <path d="M268 186q27 1 38 22m-10-16 18-31m-11 35 21-22m-23 21 3-31" fill="none" stroke="#718f73" stroke-width="4" stroke-linecap="round"/>
+    <use href="#flower" transform="translate(306 157) scale(.7)"/><use href="#flower" transform="translate(329 168) scale(.58)"/><use href="#flower" transform="translate(316 139) scale(.54)"/>
+    <use href="#heart" transform="translate(279 72) scale(.52)"/>
+  </symbol>
+
+  <symbol id="stargaze" viewBox="0 0 480 300">
+    <path d="M55 243q120-105 370 0v37H55z" fill="#dcd5f1" opacity=".7"/>
+    <circle cx="118" cy="53" r="25" fill="#fff1c9"/><path d="m180 58 5 13 14 1-11 9 4 14-12-8-12 8 4-14-11-9 14-1zm124-22 4 9 10 1-8 6 3 10-9-6-8 6 3-10-8-6 10-1z" fill="#e6ba67"/>
+    <g transform="translate(-18 28) scale(.78)"><use href="#snoopy"/><use href="#fifi" transform="translate(18 0)"/></g>
+    <path d="M188 194q30-23 64 0" fill="none" stroke="#55453f" stroke-width="5" stroke-linecap="round"/>
+    <use href="#heart" transform="translate(246 81) scale(.4)"/>
+  </symbol>
+
+  <symbol id="kiss" viewBox="0 0 480 300">
+    <ellipse cx="240" cy="265" rx="145" ry="10" fill="#f4c7d4" opacity=".6"/>
+    <g transform="translate(34 0)"><use href="#snoopy"/></g>
+    <g transform="translate(-8 0)"><use href="#fifi" transform="translate(-10 0)"/></g>
+    <path d="M281 150q21-17 37 0m-72-7q13-15 25 0" fill="none" stroke="#e99aa9" stroke-width="4" stroke-linecap="round"/>
+    <use href="#heart" transform="translate(235 54) scale(.75)"/><use href="#heart" transform="translate(291 75) scale(.38)"/><use href="#heart" transform="translate(189 83) scale(.34)"/>
+  </symbol>
+
+  <symbol id="sleep" viewBox="0 0 480 300">
+    <path d="M38 230q98-49 204 0t200 0v55H38z" fill="#f5e9d8"/>
+    <path d="M120 209q-11-28 6-43 22-19 54-3l35 21q24 15 47 7l27 18q-49 34-115 16z" fill="#fffdf9" stroke="#55453f" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M159 173q-2-31 27-39 30-8 44 16 8 17-3 31l-33 13z" fill="#fffdf9" stroke="#55453f" stroke-width="4"/>
+    <path d="M174 140q19-29 36-5l-3 31-22 10z" fill="#2e2928"/><ellipse cx="230" cy="164" rx="20" ry="12" fill="#fffdf9" stroke="#55453f" stroke-width="4"/><circle cx="249" cy="160" r="5" fill="#2e2928"/>
+    <path d="M298 211q-8-26 9-41 22-19 49-4l31 22q20 16 48 13l11 20q-47 29-102 12z" fill="#fffdf9" stroke="#55453f" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="324" cy="169" r="14" fill="#fffdf9" stroke="#55453f" stroke-width="4"/><circle cx="349" cy="154" r="13" fill="#f6c9d5" stroke="#ca8497" stroke-width="3"/><path d="M320 151q14-22 28-6l-2 26-20 11z" fill="#fffdf9" stroke="#55453f" stroke-width="4"/><ellipse cx="377" cy="174" rx="19" ry="12" fill="#fffdf9" stroke="#55453f" stroke-width="4"/><circle cx="394" cy="170" r="5" fill="#2e2928"/>
+    <path d="M244 105h18m-8-10v20m26-42h15m-7-8v16" stroke="#a9d6ea" stroke-width="4" stroke-linecap="round"/><use href="#heart" transform="translate(278 91) scale(.4)"/>
+  </symbol>
+</svg>

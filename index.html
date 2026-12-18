@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efe4">
+  <meta name="description" content="Vania, mi lugar favorito: un pequeño universo de recuerdos.">
+  <title>Vania, mi lugar favorito</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/romantic-universe.css">
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="hero" id="inicio" aria-labelledby="heroTitle">
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__copy" data-reveal>
+      <p class="eyebrow">Un pequeño lugar para nosotros</p>
+      <h1 id="heroTitle">Para mi <em>Princesita</em>.</h1>
+      <p class="hero__subtitle">Hice este pequeño lugar para guardar un poquito de todo lo que significas para mí.</p>
+      <button class="button button--primary" id="openStory" type="button">
+        CONTINUAR
+        <span aria-hidden="true">↓</span>
+      </button>
+      <svg class="scene-art scene-art--walking" viewBox="0 0 480 300" aria-hidden="true" focusable="false"><use href="assets/illustrations/snoopy-fifi-scenes.svg#walk"></use></svg>
+    </div>
+
+    <figure class="polaroid polaroid--hero" data-reveal>
+      <div class="photo-frame" data-photo="assets/images/portada.jpg" data-label="Portada">
+        <div class="photo-placeholder" role="img" aria-label="Fotografía principal pendiente de agregar">
+          <span>Colocar fotografía</span>
+          <small>assets/images/portada.jpg</small>
+        </div>
+      </div>
+      <figcaption>EL AMOR DE MI VIDA</figcaption>
+    </figure>
+
+    <p class="hero__hint" aria-hidden="true"><span></span> Nuestro universo</p>
+  </header>
+
+  <main id="historia">
+    <section class="story-section beginning" id="comenzo" aria-labelledby="beginningTitle">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">Vania Olvera</p>
+        <h2 id="beginningTitle">Donde empezó todo</h2>
+      </div>
+
+      <div class="beginning__grid">
+        <figure class="polaroid polaroid--beginning" data-reveal>
+          <div class="photo-frame" data-photo="assets/images/inicio.jpg" data-label="Inicio">
+            <div class="photo-placeholder" role="img" aria-label="Fotografía del inicio pendiente de agregar">
+              <span>Agregar primer recuerdo</span>
+              <small>assets/images/inicio.jpg</small>
+            </div>
+          </div>
+          <figcaption>Eres lo más bonito de mi vida</figcaption>
+        </figure>
+
+        <div class="beginning__copy" data-reveal>
+          <time class="special-date" datetime="2026-04-20" id="specialDate">20 de abril de 2026</time>
+          <p class="beginning__text" id="beginningText">
+            Tal vez no fue el primer día en que cruzaron nuestros caminos, pero sí el día que comenzó la historia que quiero seguir escribiendo contigo.
+          </p>
+          <blockquote id="beginningQuote">“Contigo, incluso lo cotidiano encontró un lugar especial.”</blockquote>
+          <div class="anecdote-photo" data-reveal>
+            <div class="photo-frame photo-frame--anecdote" data-photo="assets/images/regalo.jpg" data-label="Nuestro recuerdo" data-preserve-placeholder>
+              <div class="photo-placeholder" role="img" aria-label="Imagen pendiente de agregar">
+                <span>Agrega aquí una imagen</span>
+                <small>assets/images/regalo.jpg</small>
+              </div>
+            </div>
+          </div>
+          <svg class="scene-art scene-art--hug" viewBox="0 0 480 300" aria-hidden="true" focusable="false"><use href="assets/illustrations/snoopy-fifi-scenes.svg#hug"></use></svg>
+        </div>
+      </div>
+
+      <h2 class="counter-title" data-reveal>CONTADOR</h2>
+      <div class="anniversary-number" data-reveal aria-label="Número de aniversario mensual">
+        <span>Aniversario </span>
+        <strong id="anniversaryNumber">0</strong>
+      </div>
+      <div class="counter" id="counter" data-reveal aria-label="Tiempo transcurrido desde el inicio de nuestra relación">
+        <div><strong id="counterYears">0</strong><span>Años</span></div>
+        <div><strong id="counterMonths">0</strong><span>Meses</span></div>
+        <div><strong id="counterDays">0</strong><span>Días</span></div>
+      </div>
+      <div class="counter counter--clock" data-reveal aria-label="Horas, minutos y segundos desde el inicio de nuestra relación" aria-live="off">
+        <div><strong id="counterHours">00</strong><span>Horas</span></div>
+        <div><strong id="counterMinutes">00</strong><span>Minutos</span></div>
+        <div><strong id="counterSeconds">00</strong><span>Segundos</span></div>
+      </div>
+    </section>
+
+    <section class="memories-section" id="recuerdos" aria-labelledby="memoriesTitle">
+      <div class="section-heading section-heading--center" data-reveal>
+        <p class="eyebrow">Vania Olvera</p>
+        <h2 id="memoriesTitle">Nuestros recuerdos</h2>
+      </div>
+      <div class="memory-album" aria-label="Álbum de nuestros recuerdos">
+        <button class="memory-album__nav" id="memoriesPrev" type="button" aria-label="Ver recuerdos anteriores" aria-controls="memoryGrid">‹</button>
+        <div class="memory-grid" id="memoryGrid" tabindex="0" aria-label="Desliza para recorrer el álbum"></div>
+        <button class="memory-album__nav" id="memoriesNext" type="button" aria-label="Ver más recuerdos" aria-controls="memoryGrid">›</button>
+        <p class="memory-album__page" id="memoriesPage" aria-live="polite">01 / 09</p>
+      </div>
+      <svg class="scene-art scene-art--flowers" viewBox="0 0 480 300" aria-hidden="true" focusable="false"><use href="assets/illustrations/snoopy-fifi-scenes.svg#flowers"></use></svg>
+    </section>
+
+    <section class="reasons-section" id="encantos" aria-labelledby="reasonsTitle">
+      <div class="section-heading section-heading--center" data-reveal>
+        <p class="eyebrow">Vania Olvera</p>
+        <h2 id="reasonsTitle">Cosas que me encantan de ti</h2>
+      </div>
+      <div class="reasons-grid" id="reasonsGrid"></div>
+      <svg class="scene-art scene-art--stargaze" viewBox="0 0 480 300" aria-hidden="true" focusable="false"><use href="assets/illustrations/snoopy-fifi-scenes.svg#stargaze"></use></svg>
+    </section>
+
+    <section class="letter-section" id="carta" aria-labelledby="letterTitle">
+      <div class="section-heading section-heading--center" data-reveal>
+        <p class="eyebrow">Para guardar entre las manos</p>
+        <h2 id="letterTitle">Una carta para ti</h2>
+      </div>
+      <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letterCard">
+        <span class="envelope__back" aria-hidden="true"></span>
+        <span class="envelope__letter" aria-hidden="true">
+          <span>Vania</span>
+        </span>
+        <span class="envelope__front" aria-hidden="true"></span>
+        <span class="envelope__flap" aria-hidden="true"></span>
+        <span class="envelope__label">
+          <small>Para</small>
+          <strong>Vania Olvera</strong>
+          <span>Hay algo que quiero decirte...</span>
+        </span>
+      </button>
+      <article class="letter-card" id="letterCard" hidden>
+        <div id="letterContent"></div>
+      </article>
+      <svg class="scene-art scene-art--kiss" viewBox="0 0 480 300" aria-hidden="true" focusable="false"><use href="assets/illustrations/snoopy-fifi-scenes.svg#kiss"></use></svg>
+    </section>
+
+    <section class="finale" id="final" aria-labelledby="finalTitle">
+      <figure class="polaroid polaroid--final" data-reveal>
+        <div class="photo-frame" data-photo="assets/images/final.jpeg" data-label="Final">
+          <div class="photo-placeholder" role="img" aria-label="Fotografía final pendiente de agregar">
+            <span>La próxima página nos pertenece</span>
+            <small>assets/images/final.jpeg</small>
+          </div>
+        </div>
+        <figcaption>MI ESPOSITA</figcaption>
+      </figure>
+
+      <div class="finale__card" data-reveal>
+        <p class="eyebrow">La última pregunta</p>
+        <h2 id="finalTitle"></h2>
+        <div class="finale__actions" id="finalActions">
+          <button class="button button--primary" id="chooseYes" type="button">Una y mil veces <span aria-hidden="true">❤️</span></button>
+          <button class="button button--secondary" id="chooseReply" type="button">Quiero decirte algo...</button>
+        </div>
+        <div class="answer" id="answerBox" hidden>
+          <label for="personalAnswer">Escribe lo que quieras decirme</label>
+          <textarea id="personalAnswer" rows="4" maxlength="500" placeholder="Aquí puedes escribir tu respuesta..."></textarea>
+          <button class="button button--primary" id="showAnswer" type="button">Guardar aquí la respuesta</button>
+          <button class="button button--secondary" id="cancelAnswerEdit" type="button" hidden>Cancelar</button>
+        </div>
+        <article class="reply-letter" id="replyLetter" aria-live="polite" hidden>
+          <p class="eyebrow">Una carta para guardar</p>
+          <h3>Tu respuesta</h3>
+          <p class="reply-letter__text" id="writtenAnswer"></p>
+          <div class="reply-letter__actions">
+            <button class="button button--secondary" id="editAnswer" type="button">Editar carta</button>
+            <button class="button button--secondary" id="deleteAnswer" type="button">Eliminar carta</button>
+          </div>
+        </article>
+        <p class="finale__promise" id="finalPromise" hidden></p>
+        <svg class="scene-art scene-art--sleep" viewBox="0 0 480 300" aria-hidden="true" focusable="false"><use href="assets/illustrations/snoopy-fifi-scenes.svg#sleep"></use></svg>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feliz aniversario, mi amor. Te volvería a elegir una y mil veces. <span aria-hidden="true">❤️</span></p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Volver al inicio">↑</button>
+
+  <div class="modal" id="mediaModal" role="dialog" aria-modal="true" aria-labelledby="modalCaption" hidden>
+    <button class="modal__close" id="modalClose" type="button" aria-label="Cerrar visor">×</button>
+    <button class="modal__nav modal__nav--prev" id="modalPrev" type="button" aria-label="Fotografía anterior">‹</button>
+    <div class="modal__content" id="modalContent"></div>
+    <button class="modal__nav modal__nav--next" id="modalNext" type="button" aria-label="Fotografía siguiente">›</button>
+    <p class="modal__caption" id="modalCaption"></p>
+  </div>
+
+  <script src="js/memories.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

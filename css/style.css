@@ -655,6 +655,35 @@ footer p { margin: 0; font-family: var(--serif); }
   object-fit: contain;
   box-shadow: 0 20px 60px rgba(0,0,0,0.28);
 }
+.memory-polaroid {
+  width: fit-content;
+  max-width: min(420px, 100%);
+  max-height: 100%;
+  margin: 0;
+  padding: 12px 12px 0;
+  overflow: hidden;
+  background: #fffdfa;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  transform: rotate(-1deg);
+}
+.memory-polaroid__frame { display: grid; place-items: center; }
+.memory-polaroid__frame img {
+  display: block;
+  max-width: min(396px, 66vw);
+  max-height: 62vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  box-shadow: none;
+}
+.memory-polaroid figcaption {
+  min-height: 58px;
+  padding: 14px 8px 12px;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  text-align: center;
+}
 .modal__content .photo-placeholder { max-width: 520px; max-height: 520px; }
 .modal__caption {
   grid-column: 1 / -1;

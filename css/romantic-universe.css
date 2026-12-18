@@ -30,13 +30,6 @@ body {
     radial-gradient(ellipse at 78% 20%, rgba(255,255,255,.65) 0 8%, transparent 8.3%),
     linear-gradient(130deg, #fff4e5 0%, #fce4ec 45%, #dff0f8 100%);
 }
-.hero::before, .hero::after {
-  position: absolute;
-  z-index: -1;
-  color: rgba(185,108,128,.2);
-  font-family: Georgia, serif;
-  pointer-events: none;
-}
 .hero::before { content: "♡  ✦"; top: 12%; right: 7%; font-size: clamp(2rem, 6vw, 5rem); transform: rotate(12deg); }
 .hero::after { content: "✦"; left: 49%; bottom: 14%; color: rgba(169,214,234,.75); font-size: 2rem; animation: soft-twinkle 4s ease-in-out infinite; }
 .hero__grain { opacity: .07; }
@@ -44,6 +37,14 @@ body {
 .hero h1 em { color: #b96c80; }
 .hero__subtitle { color: #766b72; }
 .eyebrow { color: #ac6e82; letter-spacing: .18em; }
+.hero::before, .hero::after {
+  position: absolute;
+  z-index: -1;
+  color: rgba(185,108,128,.2);
+  font-family: Georgia, serif;
+  pointer-events: none;
+}
+
 
 .button {
   border-radius: 18px;
@@ -219,14 +220,12 @@ footer { color: #fffaf7; background: linear-gradient(100deg, #a96f85, #8d617d 55
 .back-to-top { border: 1px solid rgba(255,255,255,.55); background: #a86b82; box-shadow: 0 10px 26px rgba(92,62,80,.2); }
 
 .scene-art { display: block; height: auto; overflow: visible; pointer-events: none; }
-.scene-art--walking { width: min(300px, 62vw); margin: 18px 0 -24px 18%; animation: gentle-bob 5.5s ease-in-out infinite; }
-.scene-art--hug { width: min(230px, 54vw); margin: 12px 2% -26px auto; animation: gentle-bob 6.4s ease-in-out infinite reverse; }
-.scene-art--flowers { position: relative; z-index: 1; width: min(210px, 46vw); margin: 6px 4% -74px auto; animation: gentle-bob 6s ease-in-out infinite; }
-.scene-art--stargaze { position: relative; z-index: 1; width: min(230px, 48vw); margin: 8px auto -70px 3%; animation: gentle-bob 7s ease-in-out infinite reverse; }
-.scene-art--kiss { width: min(210px, 47vw); margin: -14px auto 12px; animation: gentle-bob 6s ease-in-out infinite; }
-.scene-art--sleep { width: min(250px, 55vw); margin: 12px 0 -22px auto; animation: gentle-bob 7s ease-in-out infinite; }
-
-@keyframes gentle-bob { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-7px) rotate(1deg); } }
+.scene-art--walking { width: min(300px, 62vw); margin: 18px 0 -24px 18%; }
+.scene-art--hug { width: min(230px, 54vw); margin: 12px 2% -26px auto; }
+.scene-art--flowers { position: relative; z-index: 1; width: min(210px, 46vw); margin: 6px 4% -74px auto; }
+.scene-art--stargaze { position: relative; z-index: 1; width: min(230px, 48vw); margin: 8px auto -70px 3%; }
+.scene-art--kiss { width: min(210px, 47vw); margin: -14px auto 12px; }
+.scene-art--sleep { width: min(250px, 55vw); margin: 12px 0 -22px auto; }
 @keyframes cloud-drift { from { transform: translateX(0); } to { transform: translateX(-24px); } }
 @keyframes soft-twinkle { 0%, 100% { opacity: .45; transform: scale(.9) rotate(0); } 50% { opacity: .95; transform: scale(1.1) rotate(16deg); } }
 

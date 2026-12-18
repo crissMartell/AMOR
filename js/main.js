@@ -362,7 +362,18 @@
     content.innerHTML = "";
     const image = new Image();
     image.alt = photo.description || "Recuerdo";
-    image.addEventListener("load", () => content.replaceChildren(image), { once: true });
+    image.addEventListener("load", () => {
+      const polaroid = document.createElement("figure");
+      polaroid.className = "memory-polaroid";
+      const frame = document.createElement("div");
+      frame.className = "memory-polaroid__frame";
+      frame.appendChild(image);
+      const label = document.createElement("figcaption");
+      label.textContent = [photo.date, photo.description].filter(Boolean).join(" · ");
+      polaroid.append(frame, label);
+      content.replaceChildren(polaroid);
+      caption.textContent = "";
+    }, { once: true });
     image.addEventListener("error", () => content.appendChild(createPlaceholder(photo.description || "Recuerdo", photo.src)), { once: true });
     image.src = photo.src;
     caption.textContent = `${photo.date ? `${photo.date} — ` : ""}${photo.description || ""}`;

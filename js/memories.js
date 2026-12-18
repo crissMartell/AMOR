@@ -79,8 +79,7 @@ Gracias por tu compañía, por tu sonrisa y por ser tú. No sé qué nos espera 
 Te amo muchisimo, Vania.`,
 
   finalQuestion: "Mi princesita, si pudiéramos volver al principio y vivir todo otra vez, ¿me volverías a elegir?",
-  finalYes: "",
-  finalReplyLabel: "Quiero decirte algo...",
+  finalYes: "¡Y así será por toda la eternidad! ❤️",
   finalPromise: "",
   finalClosing: "Mi amor. Te volvería a elegir una y mil veces.❤️"
 };

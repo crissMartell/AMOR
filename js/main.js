@@ -18,7 +18,6 @@
     setText("#beginningAnecdote", data.beginning.anecdote);
     setText("#finalTitle", data.finalQuestion);
     setText("#finalPromise", data.finalPromise);
-    setText(".finale__card .finale__actions #chooseReply", data.finalReplyLabel);
     $("footer p").textContent = data.finalClosing;
   }
 
@@ -249,79 +248,20 @@
   }
 
   function initializeFinale() {
-    const answerKey = "vaniaOlveraReplyLetter";
-    const answerInput = $("#personalAnswer");
-    const answerForm = $("#answerBox");
-    const replyLetter = $("#replyLetter");
-    const saveButton = $("#showAnswer");
-    let savedReply = null;
-
-    function renderReply() {
-      replyLetter.hidden = !savedReply;
-      $("#writtenAnswer").textContent = savedReply || "";
-    }
-
-    function beginEditing() {
-      answerInput.value = savedReply || "";
-      answerForm.hidden = false;
-      saveButton.textContent = savedReply ? "Actualizar carta" : "Guardar carta";
-      $("#cancelAnswerEdit").hidden = false;
-      answerInput.focus();
-    }
-
-    try {
-      savedReply = window.localStorage.getItem(answerKey);
-    } catch (error) {
-      console.warn("No fue posible leer la carta guardada en este navegador.", error);
-    }
-    renderReply();
-
-    $("#chooseYes").addEventListener("click", () => {
-      answerForm.hidden = true;
-      $("#cancelAnswerEdit").hidden = true;
+    function showFinalPromise() {
       const promise = $("#finalPromise");
       promise.textContent = data.finalYes;
       promise.hidden = false;
-    });
+    }
 
-    $("#chooseReply").addEventListener("click", () => {
-      beginEditing();
-    });
-
-    $("#showAnswer").addEventListener("click", () => {
-      const value = answerInput.value.trim();
-      if (!value) {
-        answerInput.focus();
-        return;
-      }
-      try {
-        window.localStorage.setItem(answerKey, value);
-        savedReply = value;
-        renderReply();
-        answerForm.hidden = true;
-        $("#cancelAnswerEdit").hidden = true;
-      } catch (error) {
-        window.alert("No se pudo guardar la carta en este navegador.");
-      }
-    });
-
-    $("#editAnswer").addEventListener("click", beginEditing);
-    $("#cancelAnswerEdit").addEventListener("click", () => {
-      answerForm.hidden = true;
-      $("#cancelAnswerEdit").hidden = true;
-    });
-    $("#deleteAnswer").addEventListener("click", () => {
-      try {
-        window.localStorage.removeItem(answerKey);
-        savedReply = null;
-        answerInput.value = "";
-        renderReply();
-        answerForm.hidden = true;
-        $("#cancelAnswerEdit").hidden = true;
-      } catch (error) {
-        window.alert("No se pudo eliminar la carta guardada en este navegador.");
-      }
-    });
+    $$(".final-choice").forEach((button) => button.addEventListener("click", () => {
+      $$(".final-choice").forEach((choice) => {
+        const selected = choice === button;
+        choice.classList.toggle("is-selected", selected);
+        choice.setAttribute("aria-pressed", String(selected));
+      });
+      showFinalPromise();
+    }));
   }
 
   let mediaItems = [];

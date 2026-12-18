@@ -148,24 +148,11 @@
         <p class="eyebrow">La última pregunta</p>
         <h2 id="finalTitle"></h2>
         <div class="finale__actions" id="finalActions">
-          <button class="button button--primary" id="chooseYes" type="button">Una y mil veces <span aria-hidden="true">❤️</span></button>
-          <button class="button button--secondary" id="chooseReply" type="button">Quiero decirte algo...</button>
+          <button class="button button--secondary final-choice" id="chooseYes" type="button" aria-pressed="false">Una y mil veces <span aria-hidden="true">❤️</span></button>
+          <button class="button button--secondary final-choice" type="button" aria-pressed="false">Por toda la eternidad <span aria-hidden="true">❤️</span></button>
+          <button class="button button--secondary final-choice" type="button" aria-pressed="false">SIN DUDARLO <span aria-hidden="true">❤️</span></button>
+          <button class="button button--secondary final-choice" type="button" aria-pressed="false">TODAS LAS ANTERIORES <span aria-hidden="true">❤️</span></button>
         </div>
-        <div class="answer" id="answerBox" hidden>
-          <label for="personalAnswer">Escribe lo que quieras decirme</label>
-          <textarea id="personalAnswer" rows="4" maxlength="500" placeholder="Aquí puedes escribir tu respuesta..."></textarea>
-          <button class="button button--primary" id="showAnswer" type="button">Guardar aquí la respuesta</button>
-          <button class="button button--secondary" id="cancelAnswerEdit" type="button" hidden>Cancelar</button>
-        </div>
-        <article class="reply-letter" id="replyLetter" aria-live="polite" hidden>
-          <p class="eyebrow">Una carta para guardar</p>
-          <h3>Tu respuesta</h3>
-          <p class="reply-letter__text" id="writtenAnswer"></p>
-          <div class="reply-letter__actions">
-            <button class="button button--secondary" id="editAnswer" type="button">Editar carta</button>
-            <button class="button button--secondary" id="deleteAnswer" type="button">Eliminar carta</button>
-          </div>
-        </article>
         <p class="finale__promise" id="finalPromise" hidden></p>
       </div>
     </section>
